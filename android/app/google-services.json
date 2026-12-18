@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "232026728088",
+    "project_id": "icydrifts-5b98d",
+    "storage_bucket": "icydrifts-5b98d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:232026728088:android:f6b0cf5afb6108aeb2d2ed",
+        "android_client_info": {
+          "package_name": "com.example.icydrifts"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "232026728088-as421ms4705k7vmvvtfnqp14mt0t178t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.icydrifts",
+            "certificate_hash": "3663bc078d99e431960d7606be0383a05aab6e7c"
+          }
+        },
+        {
+          "client_id": "232026728088-05r62knh4699eqsk899heu8bhren4kvf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1xw04OfjpNqGdxL0b7KRh2WSijS5YcSk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "232026728088-05r62knh4699eqsk899heu8bhren4kvf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "232026728088-sgm64jq4eqdmi721vjh8htrgf5etjnde.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.icydrifts"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
